@@ -1,0 +1,39 @@
+body{
+   background-color: #f0f0f0; 
+}
+.doctors{
+    padding-top: 150px;
+}
+.doc-card{
+    position: relative;
+}
+
+.doc-img{
+    width: 200px;
+    height:200px;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 50%;
+    border-bottom-left-radius: 50%;
+    overflow: hidden;
+   margin-top: -100px;
+    position:relative;
+    z-index: 10;
+    border: #f0f0f0 10px solid;
+
+}
+.doc-img img{
+    width: 200px;
+    height:200px;
+    object-fit: cover;
+}
+.doc-info{
+    padding-top: 110px;
+    margin-top: -90px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 30px;
+}
+span{
+    color: rgb(51, 147, 162);
+}
